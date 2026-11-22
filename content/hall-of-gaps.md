@@ -1,17 +1,17 @@
 # Hall of Gaps
 
-## What 2026 Best Practices the Top 50 react Projects Are Missing
+## What 2026 Best Practices the Top 50 claude Projects Are Missing
 
-> Generated 2026-11-15 by scanning the top 50 GitHub repos tagged **react** with [`axiom-check`](https://github.com/yorkisestevez/axiom).
+> Generated 2026-11-22 by scanning the top 50 GitHub repos tagged **claude** with [`axiom-check`](https://github.com/yorkisestevez/axiom).
 > Run it on your own repo: `npx axiom-check`
 
 ---
 
 ## TL;DR
 
-- **Average Axiom Score:** 73 / 100
+- **Average Axiom Score:** 71 / 100
 - **Repos scanned:** 50
-- **Top 3 gaps** appear in **84% / 82% / 82%** of repos
+- **Top 3 gaps** appear in **76% / 64% / 60%** of repos
 
 ---
 
@@ -19,16 +19,16 @@
 
 | Rank | Gap | Severity | Found In | Distribution |
 |------|-----|----------|----------|--------------|
-| 1 | **console.log in production code** | LOW | 42/50 (84%) | `█████████████████████████░░░░░` |
-| 2 | **Manual useMemo/useCallback** | LOW | 41/50 (82%) | `█████████████████████████░░░░░` |
-| 3 | **Inline styles instead of Tailwind** | LOW | 41/50 (82%) | `█████████████████████████░░░░░` |
-| 4 | **Missing .env.example** | LOW | 32/50 (64%) | `███████████████████░░░░░░░░░░░` |
-| 5 | **Missing Row Level Security** | HIGH | 23/50 (46%) | `██████████████░░░░░░░░░░░░░░░░` |
-| 6 | **Missing error boundaries** | MED | 20/50 (40%) | `████████████░░░░░░░░░░░░░░░░░░` |
-| 7 | **README missing badges** | LOW | 20/50 (40%) | `████████████░░░░░░░░░░░░░░░░░░` |
-| 8 | **Tailwind v3 deprecated classes** | MED | 16/50 (32%) | `██████████░░░░░░░░░░░░░░░░░░░░` |
-| 9 | **TypeScript strict mode disabled** | MED | 11/50 (22%) | `███████░░░░░░░░░░░░░░░░░░░░░░░` |
-| 10 | **Possible hardcoded secrets** | HIGH | 6/50 (12%) | `████░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| 1 | **Missing error boundaries** | MED | 38/50 (76%) | `███████████████████████░░░░░░░` |
+| 2 | **console.log in production code** | LOW | 32/50 (64%) | `███████████████████░░░░░░░░░░░` |
+| 3 | **README missing badges** | LOW | 30/50 (60%) | `██████████████████░░░░░░░░░░░░` |
+| 4 | **Inline styles instead of Tailwind** | LOW | 24/50 (48%) | `██████████████░░░░░░░░░░░░░░░░` |
+| 5 | **Missing .env.example** | LOW | 24/50 (48%) | `██████████████░░░░░░░░░░░░░░░░` |
+| 6 | **Manual useMemo/useCallback** | LOW | 23/50 (46%) | `██████████████░░░░░░░░░░░░░░░░` |
+| 7 | **TypeScript strict mode disabled** | MED | 20/50 (40%) | `████████████░░░░░░░░░░░░░░░░░░` |
+| 8 | **Tailwind v3 deprecated classes** | MED | 19/50 (38%) | `███████████░░░░░░░░░░░░░░░░░░░` |
+| 9 | **Missing Row Level Security** | HIGH | 16/50 (32%) | `██████████░░░░░░░░░░░░░░░░░░░░` |
+| 10 | **Possible hardcoded secrets** | HIGH | 13/50 (26%) | `████████░░░░░░░░░░░░░░░░░░░░░░` |
 
 ---
 
@@ -36,21 +36,21 @@
 
 Lowest scores — the most gaps per repo:
 
-1. **Repo A** — Score: **42/100** — 8 gaps (96,696 stars)
-2. **Repo B** — Score: **53/100** — 6 gaps (40,801 stars)
-3. **Repo C** — Score: **56/100** — 5 gaps (461,443 stars)
-4. **Repo D** — Score: **57/100** — 7 gaps (252,628 stars)
-5. **Repo E** — Score: **58/100** — 6 gaps (50,567 stars)
+1. **Repo A** — Score: **42/100** — 8 gaps (39,652 stars)
+2. **Repo B** — Score: **45/100** — 7 gaps (82,264 stars)
+3. **Repo C** — Score: **47/100** — 8 gaps (42,484 stars)
+4. **Repo D** — Score: **48/100** — 6 gaps (32,741 stars)
+5. **Repo E** — Score: **50/100** — 7 gaps (188,135 stars)
 
 ## Hall of Fame
 
 Highest scores — the cleanest repos:
 
-1. **ionic-team/ionic-framework** — Score: **91/100** — 3 gaps (52,755 stars)
-2. **pmndrs/zustand** — Score: **91/100** — 3 gaps (58,929 stars)
-3. **ruvnet/RuView** — Score: **91/100** — 3 gaps (104,346 stars)
-4. **ant-design/ant-design** — Score: **88/100** — 4 gaps (100,220 stars)
-5. **chakra-ui/chakra-ui** — Score: **85/100** — 5 gaps (40,726 stars)
+1. **ruvnet/RuView** — Score: **91/100** — 3 gaps (104,799 stars)
+2. **JCodesMore/ai-website-cloner-template** — Score: **89/100** — 2 gaps (39,625 stars)
+3. **tirth8205/code-review-graph** — Score: **86/100** — 3 gaps (32,904 stars)
+4. **OpenMontageInc/OpenMontage** — Score: **86/100** — 3 gaps (82,368 stars)
+5. **mindsdb/mindshub** — Score: **84/100** — 2 gaps (39,875 stars)
 
 ---
 

@@ -1,17 +1,17 @@
 # Hall of Gaps
 
-## What 2026 Best Practices the Top 50 claude Projects Are Missing
+## What 2026 Best Practices the Top 50 ollama Projects Are Missing
 
-> Generated 2026-11-22 by scanning the top 50 GitHub repos tagged **claude** with [`axiom-check`](https://github.com/yorkisestevez/axiom).
+> Generated 2026-11-29 by scanning the top 50 GitHub repos tagged **ollama** with [`axiom-check`](https://github.com/yorkisestevez/axiom).
 > Run it on your own repo: `npx axiom-check`
 
 ---
 
 ## TL;DR
 
-- **Average Axiom Score:** 71 / 100
+- **Average Axiom Score:** 73 / 100
 - **Repos scanned:** 50
-- **Top 3 gaps** appear in **76% / 64% / 60%** of repos
+- **Top 3 gaps** appear in **74% / 64% / 56%** of repos
 
 ---
 
@@ -19,16 +19,16 @@
 
 | Rank | Gap | Severity | Found In | Distribution |
 |------|-----|----------|----------|--------------|
-| 1 | **Missing error boundaries** | MED | 38/50 (76%) | `███████████████████████░░░░░░░` |
+| 1 | **Missing error boundaries** | MED | 37/50 (74%) | `██████████████████████░░░░░░░░` |
 | 2 | **console.log in production code** | LOW | 32/50 (64%) | `███████████████████░░░░░░░░░░░` |
-| 3 | **README missing badges** | LOW | 30/50 (60%) | `██████████████████░░░░░░░░░░░░` |
-| 4 | **Inline styles instead of Tailwind** | LOW | 24/50 (48%) | `██████████████░░░░░░░░░░░░░░░░` |
-| 5 | **Missing .env.example** | LOW | 24/50 (48%) | `██████████████░░░░░░░░░░░░░░░░` |
-| 6 | **Manual useMemo/useCallback** | LOW | 23/50 (46%) | `██████████████░░░░░░░░░░░░░░░░` |
-| 7 | **TypeScript strict mode disabled** | MED | 20/50 (40%) | `████████████░░░░░░░░░░░░░░░░░░` |
+| 3 | **Missing .env.example** | LOW | 28/50 (56%) | `█████████████████░░░░░░░░░░░░░` |
+| 4 | **Inline styles instead of Tailwind** | LOW | 27/50 (54%) | `████████████████░░░░░░░░░░░░░░` |
+| 5 | **TypeScript strict mode disabled** | MED | 25/50 (50%) | `███████████████░░░░░░░░░░░░░░░` |
+| 6 | **Manual useMemo/useCallback** | LOW | 25/50 (50%) | `███████████████░░░░░░░░░░░░░░░` |
+| 7 | **README missing badges** | LOW | 24/50 (48%) | `██████████████░░░░░░░░░░░░░░░░` |
 | 8 | **Tailwind v3 deprecated classes** | MED | 19/50 (38%) | `███████████░░░░░░░░░░░░░░░░░░░` |
-| 9 | **Missing Row Level Security** | HIGH | 16/50 (32%) | `██████████░░░░░░░░░░░░░░░░░░░░` |
-| 10 | **Possible hardcoded secrets** | HIGH | 13/50 (26%) | `████████░░░░░░░░░░░░░░░░░░░░░░` |
+| 9 | **Missing Row Level Security** | HIGH | 10/50 (20%) | `██████░░░░░░░░░░░░░░░░░░░░░░░░` |
+| 10 | **Possible hardcoded secrets** | HIGH | 7/50 (14%) | `████░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 
 ---
 
@@ -36,21 +36,21 @@
 
 Lowest scores — the most gaps per repo:
 
-1. **Repo A** — Score: **42/100** — 8 gaps (39,652 stars)
-2. **Repo B** — Score: **45/100** — 7 gaps (82,264 stars)
-3. **Repo C** — Score: **47/100** — 8 gaps (42,484 stars)
-4. **Repo D** — Score: **48/100** — 6 gaps (32,741 stars)
-5. **Repo E** — Score: **50/100** — 7 gaps (188,135 stars)
+1. **Repo A** — Score: **47/100** — 8 gaps (42,570 stars)
+2. **Repo B** — Score: **53/100** — 6 gaps (53,970 stars)
+3. **Repo C** — Score: **54/100** — 8 gaps (8,281 stars)
+4. **Repo D** — Score: **55/100** — 7 gaps (18,788 stars)
+5. **Repo E** — Score: **57/100** — 7 gaps (18,523 stars)
 
 ## Hall of Fame
 
 Highest scores — the cleanest repos:
 
-1. **ruvnet/RuView** — Score: **91/100** — 3 gaps (104,799 stars)
-2. **JCodesMore/ai-website-cloner-template** — Score: **89/100** — 2 gaps (39,625 stars)
-3. **tirth8205/code-review-graph** — Score: **86/100** — 3 gaps (32,904 stars)
-4. **OpenMontageInc/OpenMontage** — Score: **86/100** — 3 gaps (82,368 stars)
-5. **mindsdb/mindshub** — Score: **84/100** — 2 gaps (39,875 stars)
+1. **ArvinLovegood/go-stock** — Score: **92/100** — 1 gaps (8,300 stars)
+2. **clusterzx/paperless-ai** — Score: **91/100** — 3 gaps (6,180 stars)
+3. **codewhale-hq/Codewhale** — Score: **91/100** — 3 gaps (41,221 stars)
+4. **AienTech/dossier** — Score: **88/100** — 4 gaps (5,552 stars)
+5. **Tencent/WeKnora** — Score: **86/100** — 3 gaps (38,444 stars)
 
 ---
 

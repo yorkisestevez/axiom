@@ -1,17 +1,17 @@
 # Hall of Gaps
 
-## What 2026 Best Practices the Top 50 typescript Projects Are Missing
+## What 2026 Best Practices the Top 50 tailwindcss Projects Are Missing
 
-> Generated 2026-12-06 by scanning the top 50 GitHub repos tagged **typescript** with [`axiom-check`](https://github.com/yorkisestevez/axiom).
+> Generated 2026-12-14 by scanning the top 50 GitHub repos tagged **tailwindcss** with [`axiom-check`](https://github.com/yorkisestevez/axiom).
 > Run it on your own repo: `npx axiom-check`
 
 ---
 
 ## TL;DR
 
-- **Average Axiom Score:** 71 / 100
+- **Average Axiom Score:** 75 / 100
 - **Repos scanned:** 50
-- **Top 3 gaps** appear in **88% / 72% / 62%** of repos
+- **Top 3 gaps** appear in **72% / 72% / 64%** of repos
 
 ---
 
@@ -19,16 +19,16 @@
 
 | Rank | Gap | Severity | Found In | Distribution |
 |------|-----|----------|----------|--------------|
-| 1 | **console.log in production code** | LOW | 44/50 (88%) | `██████████████████████████░░░░` |
-| 2 | **Missing error boundaries** | MED | 36/50 (72%) | `██████████████████████░░░░░░░░` |
-| 3 | **Inline styles instead of Tailwind** | LOW | 31/50 (62%) | `███████████████████░░░░░░░░░░░` |
-| 4 | **Manual useMemo/useCallback** | LOW | 30/50 (60%) | `██████████████████░░░░░░░░░░░░` |
-| 5 | **Missing .env.example** | LOW | 29/50 (58%) | `█████████████████░░░░░░░░░░░░░` |
-| 6 | **Missing Row Level Security** | HIGH | 23/50 (46%) | `██████████████░░░░░░░░░░░░░░░░` |
-| 7 | **README missing badges** | LOW | 20/50 (40%) | `████████████░░░░░░░░░░░░░░░░░░` |
-| 8 | **Tailwind v3 deprecated classes** | MED | 13/50 (26%) | `████████░░░░░░░░░░░░░░░░░░░░░░` |
-| 9 | **Possible hardcoded secrets** | HIGH | 11/50 (22%) | `███████░░░░░░░░░░░░░░░░░░░░░░░` |
-| 10 | **TypeScript strict mode disabled** | MED | 7/50 (14%) | `████░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| 1 | **Missing error boundaries** | MED | 36/50 (72%) | `██████████████████████░░░░░░░░` |
+| 2 | **console.log in production code** | LOW | 36/50 (72%) | `██████████████████████░░░░░░░░` |
+| 3 | **Manual useMemo/useCallback** | LOW | 32/50 (64%) | `███████████████████░░░░░░░░░░░` |
+| 4 | **Inline styles instead of Tailwind** | LOW | 32/50 (64%) | `███████████████████░░░░░░░░░░░` |
+| 5 | **Tailwind v3 deprecated classes** | MED | 30/50 (60%) | `██████████████████░░░░░░░░░░░░` |
+| 6 | **Missing .env.example** | LOW | 30/50 (60%) | `██████████████████░░░░░░░░░░░░` |
+| 7 | **README missing badges** | LOW | 29/50 (58%) | `█████████████████░░░░░░░░░░░░░` |
+| 8 | **Missing Row Level Security** | HIGH | 10/50 (20%) | `██████░░░░░░░░░░░░░░░░░░░░░░░░` |
+| 9 | **TypeScript strict mode disabled** | MED | 10/50 (20%) | `██████░░░░░░░░░░░░░░░░░░░░░░░░` |
+| 10 | **Missing input validation** | HIGH | 1/50 (2%) | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 
 ---
 
@@ -36,21 +36,21 @@
 
 Lowest scores — the most gaps per repo:
 
-1. **Repo A** — Score: **42/100** — 8 gaps (97,286 stars)
-2. **Repo B** — Score: **45/100** — 7 gaps (82,964 stars)
-3. **Repo C** — Score: **50/100** — 7 gaps (195,522 stars)
-4. **Repo D** — Score: **50/100** — 7 gaps (51,525 stars)
-5. **Repo E** — Score: **50/100** — 7 gaps (51,083 stars)
+1. **Repo A** — Score: **60/100** — 6 gaps (29,261 stars)
+2. **Repo B** — Score: **60/100** — 6 gaps (10,736 stars)
+3. **Repo C** — Score: **63/100** — 5 gaps (12,136 stars)
+4. **Repo D** — Score: **65/100** — 6 gaps (50,815 stars)
+5. **Repo E** — Score: **65/100** — 6 gaps (22,521 stars)
 
 ## Hall of Fame
 
 Highest scores — the cleanest repos:
 
-1. **ionic-team/ionic-framework** — Score: **91/100** — 3 gaps (52,789 stars)
-2. **ruvnet/RuView** — Score: **91/100** — 3 gaps (106,297 stars)
-3. **ant-design/ant-design** — Score: **88/100** — 4 gaps (100,505 stars)
-4. **headroomlabs-ai/headroom** — Score: **86/100** — 3 gaps (81,627 stars)
-5. **bytedance/deer-flow** — Score: **86/100** — 3 gaps (86,182 stars)
+1. **nativewind/nativewind** — Score: **89/100** — 2 gaps (8,131 stars)
+2. **ixartz/Next-js-Boilerplate** — Score: **89/100** — 2 gaps (13,105 stars)
+3. **JCodesMore/ai-website-cloner-template** — Score: **89/100** — 2 gaps (41,094 stars)
+4. **kriasoft/react-starter-kit** — Score: **88/100** — 4 gaps (23,744 stars)
+5. **plausible/analytics** — Score: **88/100** — 4 gaps (30,099 stars)
 
 ---
 
